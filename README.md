@@ -7,4 +7,4 @@ An audiophile music player and Japanese lyric/Kanji study studio for **Windows P
 - **Playlists & YouTube Sync**: Local playlists and YouTube / YouTube Music playlist syncing.
 ## Run
 - **Windows PC**: Download and extract `PRISM-PC.zip` from Releases, then run `PRISM.exe`.
-- **Android**: Install `PRISM.apk` from Releases.
+- **Android**: Install `PRISM.apk` from Releases. (NOT OUT YET)
