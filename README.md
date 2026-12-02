@@ -6,6 +6,6 @@ An audiophile music player and Japanese lyric/Kanji study studio for **Windows P
 - **Polychromatic Visuals**: 3-color album-art adaptive themes, 3-strand glowing ribbon waveform seekbar, real-time Spectrum & Oscilloscope, and `Studio` / `Art Focus` / `No Art` modes.
 - **Playlists & YouTube Sync**: Local playlists and YouTube / YouTube Music playlist syncing.
 ## Run
-- **Windows PC**: Download and extract `PRISM-PC.zip` from Releases, then run `PRISM.exe`.
-- **Android**: Install `PRISM.apk` from Releases. (NOT OUT YET)
+- **Windows PC**: Download and extract `PRISM.rar` from Releases, then run `PRISM.exe`.
+- **Android**: Install `PRISM.apk` from Releases. 
 - For AI features, go to https://aistudio.google.com/ and make an API key, then open the settings tab in the app and place it. (im not gonna let u use mine)
